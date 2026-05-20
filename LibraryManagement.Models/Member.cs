@@ -1,0 +1,16 @@
+namespace LibraryManagement.Models
+{
+    public class Member
+    {
+        public int MemberId { get; set; }
+        public string FullName { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public string PhoneNumber { get; set; } = string.Empty;
+        public DateTime MembershipDate { get; set; }
+        public override string ToString()
+        {
+            return $"{FullName} (Email: {Email}, Phone: {PhoneNumber}, Member Since: {MembershipDate.ToShortDateString()})";
+        }
+
+    }
+}
